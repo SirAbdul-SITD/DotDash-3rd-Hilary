@@ -1,0 +1,41 @@
+═══════════════════════════════════════════
+DOTDASH — PLAY STORE LISTING
+com.hilaryino.dotdash
+═══════════════════════════════════════════
+
+APP TITLE (max 50 chars):
+DotDash: Nonogram Picross
+
+SHORT DESCRIPTION (max 80 chars):
+Solve the number clues to fill the grid and reveal a hidden picture! 150 levels.
+
+FULL DESCRIPTION:
+🎨 FILL. CROSS. REVEAL. 🎨
+
+The numbers beside each row and column tell you how many cells to fill, and in what runs. Read the clues, fill the right cells, cross out the rest — and a hidden picture emerges from the grid.
+
+✏️ HOW TO PLAY
+• Numbers = lengths of consecutive filled cells in that row/column
+• Switch between FILL mode and CROSS mode
+• Tap a cell, or drag to mark a whole line at once
+• A "3 1" clue means a run of 3, a gap, then a run of 1
+• Fill exactly the right cells to complete the picture
+
+✨ FEATURES
+• 150 puzzles: 5×5, 10×10 and 15×15 grids
+• Clue numbers fade out as each row and column is completed
+• Drag-to-paint for fast, fluid solving
+• Fill/cross mode toggle keeps deduction clean
+• Crisp minimalist visuals and calm ambient soundtrack
+• Haptic feedback
+• 100% offline, no ads, no purchases, zero data collection
+
+🧠 THE PICROSS / NONOGRAM CLASSIC
+Also known as Picross, Griddlers, or Hanjie — the logic puzzle where math meets art. Every solved grid is a tiny picture, and the deduction to get there is deeply satisfying.
+
+Read the clues. Reveal the picture. 🎨
+
+CATEGORY: Games > Puzzle
+CONTENT RATING: Everyone
+PRICE: Free
+TAGS: nonogram, picross, griddlers, hanjie, logic, puzzle, picture, grid, brain, numbers
